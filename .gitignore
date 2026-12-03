@@ -1,0 +1,56 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.env.local
+.venv/
+venv/
+ENV/
+env/
+
+# Test and coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+tests/first_run_test_data/
+tests/persistence_test_data/
+tests/standalone_backend_tmp/
+
+# Application user data: everything under data/ is personal (DPAPI master keys, vault verifier,
+# voiceprint, face gallery, memory, history). Only the folder skeleton and bundled models are tracked.
+data/*/**
+!data/*/.gitkeep
+!data/models/*.onnx
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.log
+*.tmp
+scratch/
+scratch_*
+test_responsiveness_fix*.py
+test_screen_reading.py
+
+# Packaging and Build artifacts (root level)
+/build/
+/dist/
+*.egg-info/
+install/
+installer/
+*.spec
+
+# Frontend dependencies & build caches (dist is tracked for standalone webview runtime)
+frontend/node_modules/
+frontend/.vite/
+frontend/*.tsbuildinfo
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
